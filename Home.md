@@ -12,7 +12,7 @@
 > - Pregunta 1: Evaluar el proveedor - Servicios, Arquitectura, y Tecnologías.
 > - Pregunta 2: Análisis de Acuerdos de Nivel de Servicio y Requisitos.
 
-- Link Disney + Padlet
+- [Link Disney + Padlet](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EdSTcgzjPldChX0Ql3ODSCoBF6gWUUoYtRcRt827vmIvuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=wsgqiB)
 
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
@@ -28,9 +28,9 @@
 #### Sustentación 
 > En el siguiente video, realizaremos la verificación funcional de los diferentes endpoints de la aplicación web: `/api/auth/signup`, `/api/auth/login`, `/api/tasks`, `/api/tasks/int:id_task`, `/api/tasks/string:download_type/int:id_task`, y `/api/tasks.`
 
-> En la segunda parte del video, se explicara el plan de pruebas definido para el proyecto con sus respectivos resultados para garantizar la calidad del mismo.
+> En la segunda parte del video, se explicara el plan de pruebas definido para el proyecto para garantizar la calidad del mismo.
  
-- [Link al video]
+- [Link al video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/ESw38a6TMDFHvJKP9EUYGG0Bdkop-dwlRBuJqtFRs9C58w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=bfchwC)
 
 ---
 
