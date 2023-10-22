@@ -6,7 +6,6 @@
 
 ---
 ## Entregas Proyecto
-> //TODO: Pasarlo a pdf previo a la entrega
 ### Semana 2
 #### Padlet de Tecnologías + SLAs
 > En el siguiente enlace, se encuentra una evaluación de Proveedor de Servicios respondiendo a las siguientes preguntas
