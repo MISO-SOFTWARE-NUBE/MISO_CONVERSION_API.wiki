@@ -24,7 +24,7 @@
 
 > En el siguiente enlace, se encuentra el documento de arquitura, donde. se expresan las vistas y las conclusiones de las pruebas ejecutadas
 
-- [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:w:/g/personal/f_orozcob_uniandes_edu_co/EYilYhddo9ZJrr5xZCu2ZEgBRMRJyeKtPDxmUevYg_w_VA?e=jsgcOI)
+- [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/Edm8pwaP8spOnKrJ8oQaipEBdwh8GoNIvCK_Zm-gwmjngA?e=YpcgRi)
 
 #### Sustentación 
 > En el siguiente video, realizaremos la verificación funcional de los diferentes endpoints de la aplicación web: `/api/auth/signup`, `/api/auth/login`, `/api/tasks`, `/api/tasks/int:id_task`, `/api/tasks/string:download_type/int:id_task`, y `/api/tasks.`
