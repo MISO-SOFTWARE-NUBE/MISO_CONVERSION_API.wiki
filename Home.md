@@ -1,8 +1,8 @@
 # Welcome to the MISO_CONVERSION_API wiki!
 ## Documentación en POSTMAN
-> En el siguiente enlace, se encuentra el workspace, la colección y la documentación del API, que sirven como insumos para las pruebas de la aplicación de conversión.
 
-- Link de workspace, collection y publicar la documentación del API
+> - [Documentación](https://documenter.getpostman.com/view/30672163/2s9YRCVWUx)
+> - [Colección](https://uniandes-my.sharepoint.com/:u:/g/personal/af_martinezc1_uniandes_edu_co/Ea8sJFbTNelJs3jA-37VTS0B8Ij41GxIxOFtZv71sdnzkQ?e=MEUKDl)
 
 ---
 ## Entregas Proyecto
