@@ -2,7 +2,7 @@
 #### Análisis caso práctico
 > En el siguiente enlace, presentamos un análisis del caso de estudio practico
 
-- [klivin apteekki]()
+- [klivin apteekki](https://uniandes-my.sharepoint.com/:b:/g/personal/j_vivast_uniandes_edu_co/EU0r-XKANSJMq46jgbCKgKEBM0C0kNyAXU91hunilz7K7w?e=rkgxoh)
 
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
