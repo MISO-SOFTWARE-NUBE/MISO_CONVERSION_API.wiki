@@ -6,6 +6,11 @@
 
 ---
 ## Entregas Proyecto
+
+- [Semana 2](semana2)
+- [Semana 3](semana3)
+
+
 ### Semana 2
 #### Padlet de Tecnologías + SLAs
 > En el siguiente enlace, se encuentra una evaluación de Proveedor de Servicios respondiendo a las siguientes preguntas
