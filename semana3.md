@@ -20,4 +20,5 @@
 
 > En la segunda parte del video, se explicara el plan de pruebas definido para el proyecto para garantizar la calidad del mismo.
  
-- [Link al video](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/ESw38a6TMDFHvJKP9EUYGG0Bdkop-dwlRBuJqtFRs9C58w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=bfchwC)
+- [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EdSh01HbspFCnLgDibv1MgcBMwX7pWU9aDGqFYydwgZYSg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Zcu8f5)
+- [Pruebas carga](link)
