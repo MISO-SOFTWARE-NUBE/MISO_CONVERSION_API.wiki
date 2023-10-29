@@ -1,8 +1,6 @@
 ### Semana 3
-#### Padlet de Tecnologías + SLAs
-> En el siguiente enlace, se encuentra una evaluación de Proveedor de Servicios respondiendo a las siguientes preguntas
-> - Pregunta 1: Evaluar el proveedor - Servicios, Arquitectura, y Tecnologías.
-> - Pregunta 2: Análisis de Acuerdos de Nivel de Servicio y Requisitos.
+#### El de richie
+> En el siguiente enlace, dsfsdfsfsfdsf
 
 - [Link Disney + Padlet](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EdSTcgzjPldChX0Ql3ODSCoBF6gWUUoYtRcRt827vmIvuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=wsgqiB)
 
