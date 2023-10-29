@@ -7,6 +7,6 @@
 ---
 ## Entregas Proyecto
 
-- [Semana 2](semana2)
-- [Semana 3](semana3)
+> - [Semana 2](semana2)
+> - [Semana 3](semana3)
 
