@@ -19,4 +19,4 @@
 > En el siguiente video, realizaremos la verificación funcional de los diferentes endpoints en una infraestructura GCP y las pruebas de carga ejecutados
  
 - [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EdSh01HbspFCnLgDibv1MgcBMwX7pWU9aDGqFYydwgZYSg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Zcu8f5)
-- [Pruebas carga](link)
+- [Pruebas carga](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/ESjEpY3Ghi5ComgEeN6YGjkBq1ZH98MJn_W1UNpbBXUTkg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=IOQ2t7)
