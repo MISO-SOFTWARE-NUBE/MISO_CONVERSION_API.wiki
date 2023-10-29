@@ -1,8 +1,8 @@
 ### Semana 3
-#### El de richie
-> En el siguiente enlace, dsfsdfsfsfdsf
+#### Análisis caso práctico
+> En el siguiente enlace, presentamos un análisis del caso de estudio practico
 
-- [Link Disney + Padlet](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EdSTcgzjPldChX0Ql3ODSCoBF6gWUUoYtRcRt827vmIvuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=wsgqiB)
+- [klivin apteekki]()
 
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
