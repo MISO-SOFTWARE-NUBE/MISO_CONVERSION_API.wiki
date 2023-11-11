@@ -2,7 +2,7 @@
 #### Análisis caso práctico
 > En el siguiente enlace, presentamos un análisis del caso de estudio practico
 
-- [Arquitectura en la nube pública](https://uniandes.padlet.org/pajesse10/caso-de-estudio-arquitectura-moodle-en-gcp-n9pp2zzib861kq3x/wish/2785487434)
+- [Arquitectura en la nube pública](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EdykntFAKflJnJmbYQ2NnR0BBx27nERiph-yjCqhiXVAmg?e=Zrnyus)
 
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
