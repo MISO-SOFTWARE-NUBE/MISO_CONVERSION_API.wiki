@@ -7,7 +7,7 @@
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
 
-- [Planificación de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EUUBj_mjn01EvG_52pP121QBGvg6orZsAmexj3BgS76aXg?e=PetoZc)
+- [Planificación de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/ETd0Wouy20JPl_djQJVBrLMBXuemSPjqfzd7V0LBi36kog?e=vMKWx9)
 
 #### Documento de la arquitectura
 
