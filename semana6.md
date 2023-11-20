@@ -13,7 +13,7 @@
 
 > En el siguiente enlace, se encuentra el documento de arquitura, donde. se expresan las vistas y las conclusiones de las pruebas ejecutadas
 
-- [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EdykntFAKflJnJmbYQ2NnR0BBx27nERiph-yjCqhiXVAmg?e=Zrnyus)
+- [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/ERCDnqlNf1lNmmTzPOxsj5YBKUvImDEigHach9jl46M3dQ?e=tkSdFc)
 
 #### Sustentación 
 > En el siguiente video, realizaremos la verificación funcional de los diferentes endpoints en una infraestructura GCP y las pruebas de carga ejecutados
