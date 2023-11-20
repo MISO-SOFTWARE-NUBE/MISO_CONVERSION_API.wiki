@@ -18,5 +18,5 @@
 #### Sustentación 
 > En el siguiente video, realizaremos la verificación funcional de los diferentes endpoints en una infraestructura GCP y las pruebas de carga ejecutados
  
-- [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/Ea9azGQFFaRAnhj11bMGCOABmYDWZH9bD3G_gzT-JSP30g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=QklxcJ)
+- [Sustentación](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/ETrAaR3JKHhBqGbh2gAmiTYB_r6hJTt0BTLwARKRYTXLGg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=5URXb8)
 
