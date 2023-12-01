@@ -1,5 +1,6 @@
-### Semana 6
-#### Análisis caso práctico
+### Semana 8
+#### Cuadro comparativo
+- [Soluciones SaaS](https://uniandes-my.sharepoint.com/:x:/g/personal/f_orozcob_uniandes_edu_co/ERayigT6NqRJoMs7-2ZIxTsBTau-KufoUyXP7Xr6MZnUVQ?e=qzV10N)
 
 #### Plan de pruebas
 > En el siguiente enlace, se encuentra el plan de pruebas definido para el proyecto, con ello se busca garantizar la calidad del producto entregado.
